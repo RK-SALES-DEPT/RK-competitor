@@ -295,7 +295,7 @@ const providers = [
     id:"yukassasber", name:"Ю.касса / СБЕР", isPrimary:false,
     highlights:["МТС Pay, Альфа Pay, Газпром Pay, Yandex Pay, Яндекс Сплит — только у Robokassa", "Работа с СМЗ и чеки для СМЗ — только у Robokassa", "Фискализация у Ю.кассы платная (доп. комиссия сверх тарифа); у Robokassa включена", "Привязка карты — только у Robokassa; у Ю.кассы отсутствует", "СБП у Ю.кассы дешевле: 0,4–0,7% против от 1,8% у Robokassa"],
     params:{
-      osobennosti: {v:"Спецтариф для клиентов с р/с в Сбере при подключении к Юкасса впервые"},
+      osobennosti: {v:"Есть спецтариф для клиентов с р/с в Сбере при подключении к Юкасса впервые\n+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"3,5%\nмин. 2,8%"},
       foreign_cards: {v:"AmericanExpress - 4%\nкобейдж карты МИР - 3,5%"},
       sbp: {v:"0,4-0,7%\nлимит 700К"},
@@ -359,7 +359,7 @@ const providers = [
     id:"cloudpayments", name:"CloudPayments", isPrimary:false,
     highlights:["Фискализация платная: +1,5% поверх операции + 1 500 ₽/год; у Robokassa включена", "МТС Pay, Альфа Pay, Газпром Pay, Yandex Pay, Яндекс Сплит — только у Robokassa", "Работа с СМЗ и Чеки для СМЗ — только у Robokassa", "Комиссия по картам у CloudPayments ниже: 2,9% мин. 2,5%"],
     params:{
-      osobennosti: {v:"На подключение второго/нескольких эквайрингов для каждого банка нужно подписывать отдельную анкету (это БРС, Тинькофф, МКБ) и ждать подключения от 1 до 3 недель\nСБП подключается не сразу - примерно через сутки, после активации проекта\nИнокарты подключается только после успешного оборота в 100К по рф картам\nЕжемесячная комиссия 900 руб. при обороте менее 50 тыс.\nВсе отмененные операции  — 50 копеек"},
+      osobennosti: {v:"- На подключение второго/нескольких эквайрингов для каждого банка нужно подписывать отдельную анкету (это БРС, Тинькофф, МКБ) и ждать подключения от 1 до 3 недель\n- СБП подключается не сразу - примерно через сутки, после активации проекта\n- Инокарты подключается только после успешного оборота в 100К по рф картам\n- Ежемесячная комиссия 900 руб. при обороте менее 50 тыс.\n- Все отмененные операции  — 50 копеек\n+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"2,9%\nмин. 2,5%"},
       foreign_cards: {v:"12,0%\nмин. 120 руб.\nПрием иностранных платежей можно подключить только после оборота в 100к по рф трафику.\nКонвертация по ЦБ РФ в момент проведения платежа.\nВывод на 8 рабочий день, что подтверждает то, что у них стоит армянская Arca."},
       sbp: {v:"от 1,5%\nMin 0,7%"},
@@ -391,7 +391,7 @@ const providers = [
     id:"getcourse", name:"GetCourse", isPrimary:false,
     highlights:["GetCourse — платформа для онлайн-курсов, не платёжный шлюз; CRM только внутри платформы", "MirPay, МТС Pay, Газпром Pay — не поддерживаются", "Холдирование и привязка карты — есть у Robokassa, у GetCourse нет", "СБП дороже: от 3,5% против от 1,8% у Robokassa"],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"Стоимость с НДС"},
       rf_cards: {v:"3,5%\nмин. 1,9%"},
       foreign_cards: {v:"10,00%"},
       sbp: {v:"от 3,5%\nкак карты"},
@@ -423,7 +423,7 @@ const providers = [
     id:"paykeeper", name:"PayKeeper", isPrimary:false,
     highlights:["Агрегатор-посредник: итоговая ставка зависит от банка-эквайера — нет прозрачности тарифов", "BNPL, рассрочка, кредит — полностью отсутствуют", "МТС Pay, Альфа Pay, Газпром Pay, Yandex Pay — не поддерживаются", "Нет фискализации по 54-ФЗ, нет работы с СМЗ"],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"1,85-2,25%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -455,7 +455,7 @@ const providers = [
     id:"tbank", name:"Т-Банк", isPrimary:false,
     highlights:["Вывод только на р/с Т-Банка", "МТС Pay, Альфа Pay, Газпром Pay, Yandex Pay, Яндекс Сплит — не поддерживаются", "Нет работы с СМЗ, нет чеков для СМЗ"],
     params:{
-      osobennosti: {v:"- ежемесячная оплата за обслуживание счета (с ним тариф по интернет эквайрингу выгоднее) 490-4490 руб. в месяц в зависимости от типа счета\n- комиссия за неуспешные операции до 1 ₽ и минимальная комиссия за операцию 3,49 ₽\n- из pay-метолов сразу доступен только Т-pay, остальные включаются по запросу\n- брендирование платежной страницы под ваш корпоративный стиль\n- помощь в настройке/интеграции"},
+      osobennosti: {v:"- ежемесячная оплата за обслуживание счета (с ним тариф по интернет эквайрингу выгоднее) 490-4490 руб. в месяц в зависимости от типа счета\n- комиссия за неуспешные операции до 1 ₽ и минимальная комиссия за операцию 3,49 ₽\n- из pay-метолов сразу доступен только Т-pay, остальные включаются по запросу\n- брендирование платежной страницы под ваш корпоративный стиль\n- помощь в настройке/интеграции\n+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"2,99-2,49%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -487,7 +487,7 @@ const providers = [
     id:"alfabank", name:"Альфа-банк", isPrimary:false,
     highlights:["Нет фискализации 54-ФЗ, рекуррентов, привязки карты, работы с СМЗ", "Из pay-методов: только MirPay, SberPay, T-Pay, AlfaPay", "МТС Pay, Газпром Pay, Yandex Pay, Яндекс Сплит — не поддерживаются", "BNPL только через Подели; нет рассрочки и кредита"],
     params:{
-      osobennosti: {v:"Для новых пользователей действует акция 1% на 3 месяца на оборот до 500К\nУсловия работы:\n- При подключении без р/с в Альфе СБП не доступен (только карты)\n- Менеджеры предлагают подключение по пакетному тарифу (карты +сбп), где нет % по экварингу, только фикс в месяц (зависит от указанного оборота), все что сверху оборота идет под 2,6%\n- Можно заключить несколько договоров на один кабинет на разные сферы деятельности (= разные ставки на разные магазины)\n- В личном кабинете будет название проектов, которое можно менять и указывать сайт к каждому проекту."},
+      osobennosti: {v:"Для новых пользователей действует акция 1% на 3 месяца на оборот до 500К\nУсловия работы:\n- При подключении без р/с в Альфе СБП не доступен (только карты)\n- Менеджеры предлагают подключение по пакетному тарифу (карты +сбп), где нет % по экварингу, только фикс в месяц (зависит от указанного оборота), все что сверху оборота идет под 2,6%\n- Можно заключить несколько договоров на один кабинет на разные сферы деятельности (= разные ставки на разные магазины)\n- В личном кабинете будет название проектов, которое можно менять и указывать сайт к каждому проекту.\n+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"2,6-2,7%\n(min 5 руб.)"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -519,7 +519,7 @@ const providers = [
     id:"ozonbank", name:"Ozon банк", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"2,2%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -551,7 +551,7 @@ const providers = [
     id:"tochkabank", name:"Точка Банк", isPrimary:false,
     highlights:["Из pay-методов только T-Pay; MirPay, SberPay, AlfaPay — не поддерживаются", "Нет иностранных карт, нет BNPL, нет рассрочки, нет кредита", "Холд, рекурренты, привязка карты — на уточнении", "Нет фискализации для СМЗ"],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"Стоимость с НДС"},
       rf_cards: {v:"3,0%\n(2,5% на старте)\nмин. 2,5%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -583,7 +583,7 @@ const providers = [
     id:"payture", name:"PayTure", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"3,2%-2,8%"},
       foreign_cards: {v:"5%\n+ 8% за конвертацию"},
       sbp: {v:"0,3 – 1 %"},
@@ -615,7 +615,7 @@ const providers = [
     id:"paymaster", name:"Pay Master", isPrimary:false,
     highlights:["Нет pay-методов, нет BNPL, нет рассрочки, нет фискализации 54-ФЗ", "Нет МТС Pay, Альфа Pay, Газпром Pay, Yandex Pay, Яндекс Сплит", "Нет работы с СМЗ"],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"2,95-2,0%\nмин. 2,0%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -647,7 +647,7 @@ const providers = [
     id:"arsenalpay", name:"Arsenal Pay", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"2,6 %"},
       foreign_cards: {v:"no"},
       sbp: {v:"no"},
@@ -679,7 +679,7 @@ const providers = [
     id:"modulbank", name:"Модуль Банк", isPrimary:false,
     highlights:["Вывод только на р/с Модуль Банка; моментальный +0,2%", "Нет pay-методов, нет холдирования, нет BNPL", "Фискализация платная: МодульКасса 0,8–1,1% от чека (нельзя с маркировкой)", "Нет работы с СМЗ"],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"Стоимость с НДС"},
       rf_cards: {v:"от 1,89%\n(2,49% на старте)"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -711,7 +711,7 @@ const providers = [
     id:"uralbank", name:"Уральский Банк", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"Стоимость с НДС"},
       rf_cards: {v:"от 2,35%\nмин. 1,30%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -743,7 +743,7 @@ const providers = [
     id:"vtbbank", name:"ВТБ Банк", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"на сайте нет инфы\nот 3,00%\nмин. 0,50%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -775,7 +775,7 @@ const providers = [
     id:"gazprombank", name:"Газпром Банк", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"2,16–2,7%\nесть акция на 0,8%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -807,7 +807,7 @@ const providers = [
     id:"raiffeisen", name:"Райффайзен банк", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"2,70%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -839,7 +839,7 @@ const providers = [
     id:"uniteller", name:"Uniteller", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"2,4%/2,3%"},
       foreign_cards: {v:"есть"},
       sbp: {v:"no"},
@@ -871,7 +871,7 @@ const providers = [
     id:"unitpay", name:"UnitPay", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"от 3,5%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,7%"},
@@ -903,7 +903,7 @@ const providers = [
     id:"best2pay", name:"Best2pay", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"3,20%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,7%"},
@@ -935,7 +935,7 @@ const providers = [
     id:"lifepay", name:"Life Pay", isPrimary:false,
     highlights:["Тарифы зависят от категории — нет прозрачности", "Нет pay-методов, нет BNPL, нет холдирования, нет фискализации 54-ФЗ", "СБП: 0,4–0,7%, но абонплата 500 ₽/мес за 1 сайт", "Нет работы с СМЗ"],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"от 2,4%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%\n500 руб./мес за 1 сайт"},
@@ -967,7 +967,7 @@ const providers = [
     id:"payselection", name:"Pay Selection", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"процессинговый центр- 8 банков\nежемесячная абонетка - 15 000 руб."},
+      osobennosti: {v:"Сервис умер - сайт не работает\nпроцессинговый центр- 8 банков\nежемесячная абонетка - 15 000 руб."},
       rf_cards: {v:"4,7% / 2,7-3%"},
       foreign_cards: {v:"no"},
       sbp: {v:"3% или 1%"},
@@ -999,7 +999,7 @@ const providers = [
     id:"walletone", name:"Wallet One", isPrimary:false,
     highlights:["СБП привязан к тарифу карт: 2,7%–2,1% — существенно выше рынка", "Нет BNPL, нет рассрочки, нет холдирования", "Нет фискализации 54-ФЗ, нет работы с СМЗ"],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"от 3,3% +1% за ИТВ"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -1031,7 +1031,7 @@ const providers = [
     id:"payanway", name:"Pay any Way", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"4,15%/3,30%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -1063,7 +1063,7 @@ const providers = [
     id:"method", name:"Совкомбанк ведет в Method", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"от 2,80%\nMin 2,40%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -1095,7 +1095,7 @@ const providers = [
     id:"cdekpay", name:"CDEK pay", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"подходит тем, кто завязан на на логистику СДЭК"},
+      osobennosti: {v:"подходит тем, кто завязан на на логистику СДЭК\n+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"от 2,60%\nMin 1,40%"},
       foreign_cards: {v:"no"},
       sbp: {v:"1,0-1,3%\nдля льготников 0,4-0,7%"},
@@ -1127,7 +1127,7 @@ const providers = [
     id:"russtandart", name:"Банк Русский Стандарт", isPrimary:false,
     highlights:[],
     params:{
-      osobennosti: {v:"unknown"},
+      osobennosti: {v:"+ 22% (СБП НДС не облагается)"},
       rf_cards: {v:"от 2,2%\nMin 0,75%"},
       foreign_cards: {v:"no"},
       sbp: {v:"0,4-0,7%"},
@@ -1276,6 +1276,8 @@ rivals.forEach(r=>{const o=document.createElement('option');o.value=r.id;o.textC
 sel.addEventListener('change',e=>{curRival=rivals.find(r=>r.id===e.target.value)||rivals[0];render();});
 document.getElementById('btn-all').addEventListener('click',()=>{if(mode==='all')return;mode='all';document.getElementById('btn-all').classList.add('on');document.getElementById('btn-diff').classList.remove('on');applyMode();});
 document.getElementById('btn-diff').addEventListener('click',()=>{if(mode==='diff')return;mode='diff';document.getElementById('btn-diff').classList.add('on');document.getElementById('btn-all').classList.remove('on');applyMode();});
+document.head.insertAdjacentHTML("beforeend","<style>.p-cell--rk .chip-ptn{display:none}<\/style>");
+renderVal=function(p){if(!p||p.v===undefined||String(p.v).trim()==="")return"<span class=\"val-unk\">—</span>";var v=String(p.v).trim(),note=p.note||"";function iu(s){return s&&(s.indexOf("http://")==0||s.indexOf("https://")==0);}function ud(u){return u.replace(/https?:\/\/(www\.)?/,"").split("/")[0].split("?")[0];}function lnk(u,t){return"<a href=\""+u+"\" target=\"_blank\" style=\"color:#525FFB;font-weight:600;font-size:12px;text-decoration:none\">🔗 "+t+"</a>";}var ni=iu(note);if(v==="unknown")return"<span class=\"val-unk\">Нет данных</span>";if(v==="link"&&ni)return lnk(note,ud(note));if(iu(v))return lnk(v,ud(v));var VL={yes:"Есть",no:"Нет",partial:"Частично",partner:"Через партнёра",request:"По запросу",soon:"Скоро"};var VI={yes:"✓",no:"✕",partial:"≈",partner:"↗",soon:"◷",request:"~"};var VC={yes:"chip chip-yes",no:"chip chip-no",partial:"chip chip-par",partner:"chip chip-ptn",request:"chip chip-req",soon:"chip chip-soon"};function es(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}if(v!=="partner"&&VL[v]){var nh=note?(ni?"<div class=\"p-note\">"+lnk(note,ud(note))+"</div>":"<div class=\"p-note\">"+es(note)+"</div>"):"";return"<span class=\""+VC[v]+"\"><i>"+VI[v]+"</i> "+VL[v]+"</span>"+nh;}if(v==="partner"&&ni)return lnk(note,ud(note));if(v==="partner"){var nh2=note?"<div class=\"p-note\">"+es(note)+"</div>":"";return"<span class=\""+VC.partner+"\"><i>"+VI.partner+"</i> "+VL.partner+"</span>"+nh2;}if(ni)return lnk(note,es(v));var nh3=note?"<div class=\"p-note\">"+es(note)+"</div>":"";return"<span class=\"val-text\">"+es(v)+"</span>"+nh3;};
 document.head.insertAdjacentHTML("beforeend","<style>.p-cell--rk .chip-ptn{display:none}<\/style>");
 renderVal=function(p){if(!p||p.v===undefined||String(p.v).trim()==="")return"<span class=\"val-unk\">—</span>";var v=String(p.v).trim(),note=p.note||"";function iu(s){return s&&(s.indexOf("http://")==0||s.indexOf("https://")==0);}function ud(u){return u.replace(/https?:\/\/(www\.)?/,"").split("/")[0].split("?")[0];}function lnk(u,t){return"<a href=\""+u+"\" target=\"_blank\" style=\"color:#525FFB;font-weight:600;font-size:12px;text-decoration:none\">🔗 "+t+"</a>";}var ni=iu(note);if(v==="unknown")return"<span class=\"val-unk\">Нет данных</span>";if(v==="link"&&ni)return lnk(note,ud(note));if(iu(v))return lnk(v,ud(v));var VL={yes:"Есть",no:"Нет",partial:"Частично",partner:"Через партнёра",request:"По запросу",soon:"Скоро"};var VI={yes:"✓",no:"✕",partial:"≈",partner:"↗",soon:"◷",request:"~"};var VC={yes:"chip chip-yes",no:"chip chip-no",partial:"chip chip-par",partner:"chip chip-ptn",request:"chip chip-req",soon:"chip chip-soon"};function es(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}if(v!=="partner"&&VL[v]){var nh=note?(ni?"<div class=\"p-note\">"+lnk(note,ud(note))+"</div>":"<div class=\"p-note\">"+es(note)+"</div>"):"";return"<span class=\""+VC[v]+"\"><i>"+VI[v]+"</i> "+VL[v]+"</span>"+nh;}if(v==="partner"&&ni)return lnk(note,ud(note));if(v==="partner"){var nh2=note?"<div class=\"p-note\">"+es(note)+"</div>":"";return"<span class=\""+VC.partner+"\"><i>"+VI.partner+"</i> "+VL.partner+"</span>"+nh2;}if(ni)return lnk(note,es(v));var nh3=note?"<div class=\"p-note\">"+es(note)+"</div>":"";return"<span class=\"val-text\">"+es(v)+"</span>"+nh3;};
 document.head.insertAdjacentHTML("beforeend","<style>.p-cell--rk .chip-ptn{display:none}<\/style>");
